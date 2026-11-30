@@ -1,0 +1,4 @@
+[build]
+  # Static site: no build step, publish the folder containing index.html
+  publish = "EveningShakeProductions"
+  command = ""
