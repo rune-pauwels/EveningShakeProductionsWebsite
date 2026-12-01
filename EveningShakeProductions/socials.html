@@ -3,20 +3,51 @@
 <head>
     <meta charset="utf-8" />
     <title>Evening Shake Productions</title>
+
     <style>
-        /* Center everything and set the font */
+        /* Achtergrondkleur instellen */
         body {
             background-color: #3a4c63;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 8px; /* Behoudt de zwevende rand rondom het menu */
+            padding: 0;
+        }
+
+        /* EXACT dezelfde navigatiebalk CSS als de juiste pagina (foto 2) */
+        ul {
+            list-style-type: none;
             margin: 0;
             padding: 0;
+            overflow: hidden;
+            background-color: #bbd3fa;
+        }
+
+        li {
+            float: left;
+        }
+
+            li a {
+                display: block;
+                color: #000000; /* Geforceerd diepzwart zoals foto 2 */
+                text-align: center;
+                padding: 14px 16px;
+                text-decoration: none;
+                font-family: initial; /* Reset het lettertype voor het menu naar de standaard van foto 2 */
+            }
+
+                li a:hover {
+                    background-color: #87aeed;
+                }
+
+        /* Vanaf hier begint de specifieke styling voor de rest van de social-pagina */
+        .page-content {
             display: flex;
             flex-direction: column;
             align-items: center;
-            min-height: 100vh;
+            min-height: calc(100vh - 100px);
+            width: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Alleen hier voor de knoppen */
         }
 
-        /* Styling for the header area */
         .header-container {
             width: 100%;
             text-align: center;
@@ -40,7 +71,6 @@
             margin-bottom: 40px;
         }
 
-        /* Container for the stacked social buttons */
         .links-container {
             display: flex;
             flex-direction: column;
@@ -49,7 +79,6 @@
             max-width: 400px;
         }
 
-        /* Elegant button styling */
         .social-btn {
             display: flex;
             align-items: center;
@@ -66,41 +95,53 @@
             transition: all 0.2s ease;
         }
 
-        /* Smooth interactive hover effect */
-        .social-btn:hover {
-            background-color: rgba(255, 255, 255, 0.12);
-            border-color: #bbd3fa;
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
-        }
+            .social-btn:hover {
+                background-color: rgba(255, 255, 255, 0.12);
+                border-color: #bbd3fa;
+                transform: translateY(-2px);
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+            }
 
-        /* Keeps your original 42px icon sizes perfectly aligned */
-        .social-btn img {
-            width: 42px;
-            height: 42px;
-            object-fit: contain;
-        }
+            .social-btn img {
+                width: 42px;
+                height: 42px;
+                object-fit: contain;
+            }
     </style>
 </head>
 <body>
 
-    <div class="header-container">
-        <h1>Our socials</h1>
-        <hr />
-    </div>
+    <!-- Navigatiebalk: Exact identiek aan foto 2 -->
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="About_us.html">About us</a></li>
+        <li><a href="scheduled.html">Scheduled releases</a></li>
+        <li><a href="released.html">Already released</a></li>
+        <li><a href="collabs.html">Upcoming collabs</a></li>
+    </ul>
 
-    <div class="links-container">
-        <!-- SoundCloud Button -->
-        <a href="https://soundcloud.com/evening-shake-productions" target="_blank" class="social-btn">
-            <img src="soundcloud.png" alt="soundcloud">
-            Listen on SoundCloud
-        </a>
+    <!-- Inhoud van de social pagina -->
+    <div class="page-content">
 
-        <!-- TikTok Button -->
-        <a href="https://www.tiktok.com/@eveningshakeprodu" target="_blank" class="social-btn">
-            <img src="TikTok.png" alt="tiktok">
-            Watch on TikTok
-        </a>
+        <div class="header-container">
+            <h1>Our socials</h1>
+            <hr />
+        </div>
+
+        <div class="links-container">
+            <!-- SoundCloud Button -->
+            <a href="https://soundcloud.com" target="_blank" class="social-btn">
+                <img src="soundcloud.png" alt="soundcloud">
+                Listen on SoundCloud
+            </a>
+
+            <!-- TikTok Button -->
+            <a href="https://tiktok.com" target="_blank" class="social-btn">
+                <img src="TikTok.png" alt="tiktok">
+                Watch on TikTok
+            </a>
+        </div>
+
     </div>
 
 </body>

@@ -3,9 +3,47 @@
 <head>
     <meta charset="utf-8" />
     <title>Evening Shake Productions</title>
+    <style>
+        /* We use a specific class name so it doesn't conflict with other lists */
+        ul.nav-bar {
+            list-style-type: none !important; /* Forces bullets to disappear */
+            margin: 0 0 20px 0 !important; /* Adds a 20px gap beneath the menu */
+            padding: 0 !important;
+            overflow: hidden !important;
+            background-color: #bbd3fa !important;
+            width: 100% !important; /* Forces it to span the full width */
+            display: block !important; /* Prevents side-by-side box jumping */
+            clear: both !important; /* Blocks other elements from floating next to it */
+        }
+
+            ul.nav-bar li {
+                float: left !important;
+                list-style: none !important;
+            }
+
+                ul.nav-bar li a {
+                    display: block !important;
+                    color: black !important;
+                    text-align: center !important;
+                    padding: 14px 16px !important;
+                    text-decoration: none !important;
+                }
+
+                    ul.nav-bar li a:hover {
+                        background-color: #87aeed !important;
+                    }
+    </style>
 </head>
 <body style="background-color: #3a4c63;">
+    <ul class="nav-bar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="About_us.html">About us</a></li>
+        <li><a href="scheduled.html">Scheduled releases</a></li>
+        <li><a href="collabs.html">Upcoming collabs</a></li>
+        <li><a href="socials.html">Our socials</a></li>
+    </ul>
     <h1 style="color: #bbd3fa; text-align: center;"><ins>Already released</ins></h1>
+
     <hr />
     <div style="background-color: #bbd3fa; display: flex; align-items: center; padding: 20px; margin-left: 20px; max-width: 800px; border-radius: 8px;">
         <img src="SniffingPowder.png" style="width: 200px; height: auto; margin-right: 25px; display: block; border-radius: 4px;">
