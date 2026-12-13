@@ -90,12 +90,18 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="About_us.html" />
+    <Content Include="Christmas Groove %28Slowtempo%29 Preview.mp3" />
+    <Content Include="Christmas Groove %28Uptempo%29 Preview.mp3" />
+    <Content Include="Christmas_Groove_Slowtempo.png" />
+    <Content Include="Christmas_Groove_Uptempo.png" />
     <Content Include="collabs.html" />
     <Content Include="frog.png" />
     <Content Include="index.html" />
     <Content Include="nickeh30.jpg" />
+    <Content Include="On that GAS STATION CANDY.mp3" />
     <Content Include="One Burger Please Preview.mp3" />
     <Content Include="One_Burger_Please.png" />
+    <Content Include="On_that_GAS_STATION_CANDY.png" />
     <Content Include="released.html" />
     <Content Include="santa.jpg" />
     <Content Include="scheduled.html" />
@@ -103,8 +109,10 @@
     <Content Include="SniffingPowder.png" />
     <Content Include="socials.html" />
     <Content Include="soundcloud.png" />
+    <Content Include="StraightSheetYoSlowReverb.mp3" />
     <Content Include="Straight Sheet Yo Preview.mp3" />
     <Content Include="StraightSheetYo.png" />
+    <Content Include="Straight_Sheet_Yo_Slowed__Reverb.png" />
     <Content Include="TikTok.png" />
     <Content Include="Web.config" />
   </ItemGroup>
